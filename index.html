@@ -13,6 +13,8 @@
 </head>
 <body>
     <div class="ambient-layer" aria-hidden="true"></div>
+    <div class="lantern-layer" id="lanternLayer" aria-hidden="true"></div>
+    <div class="wish-sky-layer" id="wishSkyLayer" aria-hidden="true"></div>
 
     <main id="app">
         <!-- Phong bì mở đầu -->
@@ -30,19 +32,18 @@
         <!-- Nội dung chính: chữ gõ dần dần trên màn hình -->
         <section class="cinema-stage" id="cardStage" hidden>
             <div class="screen-stage" id="recapLines">
-                <p class="recap-line">Hôm nay là một ngày thật đặc biệt...</p>
-                <p class="recap-line">Chúc ... một tuổi mới thật nhiều sức khỏe, hạnh phúc.</p>
-                <p class="recap-line recap-highlight">Chúc mừng sinh nhật!</p>
+                <p class="recap-line">Chúc mừng sinh nhật Bảo nha!</p>
+                <p class="recap-line">Tuổi mới thật nhiều may mắn, niềm vui và sức khỏe hen, bớt ô vờ thin kin lại nhen kkk.</p>
+                <p class="recap-line">Tuy chơi với nhau cũng khá lâu rồi, dù chỉ qua cái màn hình thôi nhưng P cũng thấy rất may mắn khi được là một phần ký ức của nhau.</p>
+                <p class="recap-line">Hy vọng không chỉ dừng lại ở ký ức, mà còn cả hiện tại và tương lai nữa nhỉ :)).</p>
+                <p class="recap-line">B cũng nghĩ vậy mà phải hông :)).</p>
+                <p class="recap-line">Không biết chúc gì nhiều nên chỉ chúc xíu xiu vậy thôi, nói chung tóm gọn cái chân lại là sinh nhật dui dẻ!!!</p>
             </div>
 
             <div class="recap-finale" id="recapFinale" hidden>
                 <div class="candle-box" id="candleBox">
                     <span class="flame" id="flame"></span>
                     <span class="cake">🎂</span>
-                </div>
-                <div class="recap-actions">
-                    <button class="btn btn-primary" id="burstBtn" type="button">🎊 Bắn pháo giấy</button>
-                    <button class="nav-btn" id="replayRecapBtn" type="button">↺ Xem lại</button>
                 </div>
             </div>
         </section>
